@@ -14,24 +14,24 @@
 <meta property="og:url" content="https://alexgreen-art.github.io/portfolio/">
 <meta property="og:locale" content="pl_PL">
 <link rel="canonical" href="https://alexgreen-art.github.io/portfolio/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%234a3aa8'/><rect x='7' y='9' width='18' height='3' fill='%23f5f3ef'/><rect x='7' y='15' width='18' height='3' fill='%23f5f3ef'/><rect x='7' y='21' width='11' height='3' fill='%23f5f3ef'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%2312352a'/><rect x='7' y='9' width='18' height='3' fill='%23d3a53c'/><rect x='7' y='15' width='18' height='3' fill='%23d3a53c'/><rect x='7' y='21' width='11' height='3' fill='%23d3a53c'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styl.css?v=36">
+<link rel="stylesheet" href="styl.css?v=38">
 </head>
 <body>
 
 <header class="pasek">
   <div class="owijka pasek-rzad">
-    <a class="znak" href="#gora"><img src="img/logo.png" width="300" height="300" alt=""><span>AlexGreen-Art<em>strony dla małych firm</em></span></a>
+    <a class="znak" href="#gora"><img src="img/logo.png?v=2" width="168" height="168" alt=""><span>AlexGreen-Art<em>strony dla małych firm</em></span></a>
     <nav class="nav-desktop">
       <a href="#realizacje">Projekty</a>
       <a href="#modernizacja">Modernizacja</a>
-      <a href="#aplikacje">Aplikacje i gry</a>
       <a href="#jak">Jak pracuję</a>
       <a href="#cennik">Wycena</a>
       <a href="#omnie">O mnie</a>
+      <a href="#aplikacje">Aplikacje i gry</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
     <a class="tel" href="mailto:alexgreen.strony@gmail.com">Napisz do mnie</a>
@@ -43,10 +43,10 @@
     <div class="owijka">
       <a href="#realizacje">Projekty</a>
       <a href="#modernizacja">Modernizacja</a>
-      <a href="#aplikacje">Aplikacje i gry</a>
       <a href="#jak">Jak pracuję</a>
       <a href="#cennik">Wycena</a>
       <a href="#omnie">O mnie</a>
+      <a href="#aplikacje">Aplikacje i gry</a>
       <a href="#kontakt">Kontakt</a>
       <a class="menu-tel-numer" href="mailto:alexgreen.strony@gmail.com">Napisz do mnie</a>
     </div>
@@ -157,10 +157,16 @@
           <p class="praca-branza">Kultura · Łódź</p>
           <h3>Teatr na Piętrze</h3>
           <p class="praca-problem"><b>Problem:</b> widz ma jedno pytanie — czy na ten spektakl są jeszcze miejsca. Repertuar bez tej informacji zmusza go do telefonu.</p>
-          <p class="praca-rozw"><b>Rozwiązanie:</b> stan miejsc przy każdej dacie, aż do „wyprzedane", aktualizowany ręcznie przez teatr. Bez systemu rezerwacji, na który mała scena i tak by nie wydała pieniędzy — a widz i tak wie, czy warto dzwonić.</p>
+          <p class="praca-rozw"><b>Rozwiązanie:</b> stan miejsc przy każdej dacie, aż do „wyprzedane”, aktualizowany ręcznie przez teatr. Bez systemu rezerwacji, na który mała scena i tak by nie wydała pieniędzy — a widz i tak wie, czy warto dzwonić.</p>
           <a class="praca-link" href="https://alexgreen-art.github.io/teatr/" target="_blank" rel="noopener">Otwórz projekt</a>
         </div>
       </article>
+
+    </div>
+
+    <details class="reszta">
+      <summary class="btn btn-obrys"><span class="reszta-pokaz">Pokaż pozostałe pięć projektów</span><span class="reszta-zwin">Zwiń pozostałe projekty</span></summary>
+      <div class="prace prace-reszta">
 
       <article class="praca" id="p-ksiegarnia">
         <a class="praca-foto" href="https://alexgreen-art.github.io/ksiegarnia/" target="_blank" rel="noopener">
@@ -227,12 +233,13 @@
           <p class="praca-branza">Siłownia · Warszawa</p>
           <h3>PowerGym</h3>
           <p class="praca-problem"><b>Problem:</b> człowiek zapisuje się na siłownię albo nie zapisuje w trakcie jednej wizyty na stronie. Decydują dwie rzeczy: czy są zajęcia o porze, o której może przyjść, i ile to kosztuje.</p>
-          <p class="praca-rozw"><b>Rozwiązanie:</b> grafik tygodniowy do przeklikania i cennik z trzema pakietami podany wprost, bez „zapytaj o ofertę". Reszta strony może poczekać — bez tych dwóch rzeczy nie ma decyzji.</p>
+          <p class="praca-rozw"><b>Rozwiązanie:</b> grafik tygodniowy do przeklikania i cennik z trzema pakietami podany wprost, bez „zapytaj o ofertę”. Reszta strony może poczekać — bez tych dwóch rzeczy nie ma decyzji.</p>
           <a class="praca-link" href="https://alexgreen-art.github.io/powergym/" target="_blank" rel="noopener">Otwórz projekt</a>
         </div>
       </article>
 
-    </div>
+      </div>
+    </details>
   </div>
 </section>
 
@@ -269,6 +276,141 @@
       <div>
         <p class="praca-problem"><b>Problem:</b> na telefonie widać miniaturkę, którą trzeba powiększać palcami. Numeru nie da się kliknąć, z dziewięciu pozycji w menu żadna nie działa, promocja skończyła się w 2011 roku, a w polskich znakach są krzaczki.</p>
         <p class="praca-rozw"><b>Rozwiązanie:</b> te same informacje ułożone od nowa w pięć działających podstron. Telefon i wycena ze zdjęcia są pod kciukiem, a najbliższy wolny termin i cennik właściciel zmienia sam, w jednym pliku.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blok" id="jak">
+  <div class="owijka">
+    <div class="naglowek">
+      <div>
+        <p class="nadpis">Jak pracuję</p>
+        <h2 class="tytul">Zaczynam od pytania, czemu ta strona ma służyć.</h2>
+      </div>
+      <p class="wstep">Strona ma doprowadzić kogoś do konkretnego działania: telefonu, zapytania, rezerwacji albo dojazdu pod właściwy adres. Dlatego nie dokładam elementów tylko po to, żeby wyglądała na bardziej rozbudowaną.</p>
+    </div>
+
+    <ol class="kroki">
+      <li>
+        <b>Rozmowa</b>
+        <span>Dowiaduję się, czym zajmuje się firma i czego szukają jej klienci. Na tej podstawie powstaje układ strony.</span>
+      </li>
+      <li>
+        <b>Materiały</b>
+        <span>Potrzebuję opisu firmy, danych kontaktowych i zdjęć. Termin liczy się od ich otrzymania, nie od pierwszej rozmowy — to najczęstsza przyczyna obsuwy.</span>
+      </li>
+      <li>
+        <b>Pierwsza wersja</b>
+        <span>Pokazuję działającą stronę pod tymczasowym adresem, na komputerze i na telefonie. Nie makietę w grafice, tylko rzecz, którą da się kliknąć.</span>
+      </li>
+      <li>
+        <b>Dwie rundy poprawek</b>
+        <span>W cenie są dwie. Kolejne wyceniam osobno i mówię o tym przed, nie po.</span>
+      </li>
+      <li>
+        <b>Publikacja</b>
+        <span>Podpinam domenę, ustawiam certyfikat i sprawdzam, czy poczta firmowa dalej działa. To ostatnie potrafi paść przy zmianie adresu i mało kto o tym uprzedza.</span>
+      </li>
+    </ol>
+
+    <div class="dwie-listy">
+      <div>
+        <h3>W cenie</h3>
+        <ul class="lista lista-tak">
+          <li>Projekt indywidualny, bez gotowego szablonu</li>
+          <li>Wersja na komputer i telefon</li>
+          <li>Klikalny telefon i adres e-mail</li>
+          <li>Poprawna miniatura przy wysyłaniu linku na Facebooka</li>
+          <li>Optymalizacja zdjęć i szybkie ładowanie</li>
+          <li>Tytuły, opisy i podstawowe dane dla wyszukiwarek</li>
+          <li>Pomoc przy podpięciu domeny</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Poza ceną, do ustalenia osobno</h3>
+        <ul class="lista lista-nie">
+          <li>Pisanie tekstów o firmie od zera</li>
+          <li>Sesja zdjęciowa na miejscu</li>
+          <li>Sklep internetowy i płatności online</li>
+          <li>System rezerwacji — zwykle taniej podpiąć ten, z którego firma już korzysta</li>
+          <li>Blog i aktualności, bo każdy wpis to dodatkowa praca</li>
+          <li>Druga wersja językowa</li>
+          <li>Stała opieka nad stroną po oddaniu</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blok blok-cien" id="cennik">
+  <div class="owijka">
+    <div class="naglowek">
+      <div>
+        <p class="nadpis">Wycena</p>
+        <h2 class="tytul">Każdy projekt wyceniam osobno, bo każdy jest inny.</h2>
+      </div>
+      <p class="wstep">Strona jednoosobowej pracowni i strona przychodni z cennikiem, zespołem i informacją dyżurną wymagają zupełnie innej pracy, więc trudno je wycenić jedną stawką. Najprostsze strony zaczynają się od 1000 zł, strony z podstronami i funkcjami kosztują więcej. Kwotę podaję po rozmowie, kiedy wiem już, co ta konkretna strona ma robić.</p>
+    </div>
+
+    <div class="dwie-kolumny">
+      <div>
+        <h3 class="podtytul">Od czego zależy cena</h3>
+        <ul class="lista lista-tak">
+          <li>Czy wszystko mieści się na jednej stronie, czy potrzebne są osobne podstrony</li>
+          <li>Czy strona ma coś robić — pokazywać wolne terminy, przeliczać, przełączać ofertę — czy tylko informować</li>
+          <li>Czy teksty i zdjęcia są gotowe, czy trzeba je najpierw uporządkować</li>
+          <li>Ile rzeczy zmienia się w czasie i jak często ktoś będzie musiał je aktualizować</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="podtytul">Jak to wygląda w praktyce</h3>
+        <p>Po pierwszej wymianie wiadomości — kilka zdań o firmie wystarczy — podaję konkretną kwotę i zakres na piśmie. Ta kwota się nie zmienia, chyba że w trakcie pojawi się prośba o coś, czego nie było w ustaleniach. Wtedy mówię o tym przed, nie po.</p>
+        <p>Do tego dochodzi domena, orientacyjnie 60–140 zł rocznie, płacona bezpośrednio do rejestratora, nie do mnie. Hosting strony w tym wariancie nie kosztuje nic.</p>
+      </div>
+    </div>
+
+    <aside class="fakty fakty-szeroko" aria-label="Zasady współpracy">
+      <p class="fakty-tytul">Zasady</p>
+      <dl class="fakty-lista">
+        <div>
+          <dt>Jedna płatność</dt>
+          <dd>Bez abonamentu za system i bez opłat za wtyczki.</dd>
+        </div>
+        <div>
+          <dt>Domena 60–140 zł rocznie</dt>
+          <dd>Jedyny stały koszt, płacony do rejestratora, nie do mnie.</dd>
+        </div>
+        <div>
+          <dt>Kod należy do firmy, nie do mnie</dt>
+          <dd>Domena jest rejestrowana na dane firmy. Stronę można w każdej chwili przenieść gdzie indziej albo zlecić jej rozwój komuś innemu.</dd>
+        </div>
+        <div>
+          <dt>Dwie rundy poprawek w cenie</dt>
+          <dd>Kolejne wyceniam osobno i mówię o tym przed, nie po.</dd>
+        </div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="blok blok-ciemny" id="omnie">
+  <div class="owijka">
+    <div class="naglowek">
+      <div>
+        <p class="nadpis">O mnie</p>
+        <h2 class="tytul">Robię strony dla firm, które nie mają działu marketingu.</h2>
+      </div>
+      <p class="wstep">Pracuję pod nazwą AlexGreen-Art, zdalnie, z całą Polską. Najlepiej rozumiem firmy prowadzone przez jedną, dwie albo trzy osoby — takie, gdzie właściciel sam odbiera telefon i sam liczy, czy coś się opłaca.</p>
+    </div>
+    <div class="omnie-uklad">
+      <figure class="portret">
+        <img src="img/portret.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="AlexGreen-Art">
+      </figure>
+      <div>
+        <p>Zanim cokolwiek zaprojektuję, pytam, po co ludzie dzwonią do firmy i czego szukają, kiedy trafią na stronę. Na tej podstawie powstaje jej układ: co ma być na samej górze, czego w ogóle nie musi być i dokąd ma prowadzić przycisk.</p>
+        <p>Nie zostawiam nikogo samego ze zdjęciami. Spośród tych, które są, wybieram te, które się nadadzą, kadruję je i przygotowuję do publikacji. Zajmuję się fotografią i pracą plastyczną, więc widzę, które zdjęcie zadziała, a które popsuje całe wrażenie.</p>
+          <p>Przez wiele lat zajmowałam się zawodowo jakością danych w dużych systemach firmowych. Stąd nawyk sprawdzania wszystkiego dwa razy: godzin otwarcia, cen, numerów telefonów i linków, zanim strona trafi do ludzi.</p>
       </div>
     </div>
   </div>
@@ -393,143 +535,6 @@
   </div>
 </section>
 
-<section class="blok blok-cien" id="jak">
-  <div class="owijka">
-    <div class="naglowek">
-      <div>
-        <p class="nadpis">Jak pracuję</p>
-        <h2 class="tytul">Zaczynam od pytania, czemu ta strona ma służyć.</h2>
-      </div>
-      <p class="wstep">Strona ma doprowadzić kogoś do konkretnego działania: telefonu, zapytania, rezerwacji albo dojazdu pod właściwy adres. Dlatego nie dokładam elementów tylko po to, żeby wyglądała na bardziej rozbudowaną.</p>
-    </div>
-
-    <ol class="kroki">
-      <li>
-        <b>Rozmowa</b>
-        <span>Dowiaduję się, czym zajmuje się firma i czego szukają jej klienci. Na tej podstawie powstaje układ strony.</span>
-      </li>
-      <li>
-        <b>Materiały</b>
-        <span>Potrzebuję opisu firmy, danych kontaktowych i zdjęć. Termin liczy się od ich otrzymania, nie od pierwszej rozmowy — to najczęstsza przyczyna obsuwy.</span>
-      </li>
-      <li>
-        <b>Pierwsza wersja</b>
-        <span>Pokazuję działającą stronę pod tymczasowym adresem, na komputerze i na telefonie. Nie makietę w grafice, tylko rzecz, którą da się kliknąć.</span>
-      </li>
-      <li>
-        <b>Dwie rundy poprawek</b>
-        <span>W cenie są dwie. Kolejne wyceniam osobno i mówię o tym przed, nie po.</span>
-      </li>
-      <li>
-        <b>Publikacja</b>
-        <span>Podpinam domenę, ustawiam certyfikat i sprawdzam, czy poczta firmowa dalej działa. To ostatnie potrafi paść przy zmianie adresu i mało kto o tym uprzedza.</span>
-      </li>
-    </ol>
-
-    <div class="dwie-listy">
-      <div>
-        <h3>W cenie</h3>
-        <ul class="lista lista-tak">
-          <li>Projekt indywidualny, bez gotowego szablonu</li>
-          <li>Wersja na komputer i telefon</li>
-          <li>Klikalny telefon i adres e-mail</li>
-          <li>Poprawna miniatura przy wysyłaniu linku na Facebooka</li>
-          <li>Optymalizacja zdjęć i szybkie ładowanie</li>
-          <li>Tytuły, opisy i podstawowe dane dla wyszukiwarek</li>
-          <li>Pomoc przy podpięciu domeny</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Poza ceną, do ustalenia osobno</h3>
-        <ul class="lista lista-nie">
-          <li>Pisanie tekstów o firmie od zera</li>
-          <li>Sesja zdjęciowa na miejscu</li>
-          <li>Sklep internetowy i płatności online</li>
-          <li>System rezerwacji — zwykle taniej podpiąć ten, z którego firma już korzysta</li>
-          <li>Blog i aktualności, bo każdy wpis to dodatkowa praca</li>
-          <li>Druga wersja językowa</li>
-          <li>Stała opieka nad stroną po oddaniu</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="blok" id="cennik">
-  <div class="owijka">
-    <div class="naglowek">
-      <div>
-        <p class="nadpis">Wycena</p>
-        <h2 class="tytul">Każdy projekt wyceniam osobno, bo każdy jest inny.</h2>
-      </div>
-      <p class="wstep">Strona jednoosobowej pracowni i strona przychodni z cennikiem, zespołem i informacją dyżurną wymagają zupełnie innej pracy, więc trudno je wycenić jedną stawką. Najprostsze strony zaczynają się od 1000 zł, strony z podstronami i funkcjami kosztują więcej. Kwotę podaję po rozmowie, kiedy wiem już, co ta konkretna strona ma robić.</p>
-    </div>
-
-    <div class="dwie-kolumny">
-      <div>
-        <h3 class="podtytul">Od czego zależy cena</h3>
-        <ul class="lista lista-tak">
-          <li>Czy wszystko mieści się na jednej stronie, czy potrzebne są osobne podstrony</li>
-          <li>Czy strona ma coś robić — pokazywać wolne terminy, przeliczać, przełączać ofertę — czy tylko informować</li>
-          <li>Czy teksty i zdjęcia są gotowe, czy trzeba je najpierw uporządkować</li>
-          <li>Ile rzeczy zmienia się w czasie i jak często ktoś będzie musiał je aktualizować</li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="podtytul">Jak to wygląda w praktyce</h3>
-        <p>Po pierwszej wymianie wiadomości — kilka zdań o firmie wystarczy — podaję konkretną kwotę i zakres na piśmie. Ta kwota się nie zmienia, chyba że w trakcie pojawi się prośba o coś, czego nie było w ustaleniach. Wtedy mówię o tym przed, nie po.</p>
-        <p>Do tego dochodzi domena, orientacyjnie 60–140 zł rocznie, płacona bezpośrednio do rejestratora, nie do mnie. Hosting strony w tym wariancie nie kosztuje nic.</p>
-      </div>
-    </div>
-
-    <aside class="fakty fakty-szeroko" aria-label="Zasady współpracy">
-      <p class="fakty-tytul">Zasady</p>
-      <dl class="fakty-lista">
-        <div>
-          <dt>Jedna płatność</dt>
-          <dd>Bez abonamentu za system i bez opłat za wtyczki.</dd>
-        </div>
-        <div>
-          <dt>Domena 60–140 zł rocznie</dt>
-          <dd>Jedyny stały koszt, płacony do rejestratora, nie do mnie.</dd>
-        </div>
-        <div>
-          <dt>Kod należy do firmy, nie do mnie</dt>
-          <dd>Domena jest rejestrowana na dane firmy. Stronę można w każdej chwili przenieść gdzie indziej.</dd>
-        </div>
-        <div>
-          <dt>Dwie rundy poprawek w cenie</dt>
-          <dd>Kolejne wyceniam osobno i mówię o tym przed, nie po.</dd>
-        </div>
-      </dl>
-    </aside>
-  </div>
-</section>
-
-<section class="blok blok-ciemny" id="omnie">
-  <div class="owijka">
-    <div class="naglowek">
-      <div>
-        <p class="nadpis">O mnie</p>
-        <h2 class="tytul">Robię strony dla firm, które nie mają działu marketingu.</h2>
-      </div>
-      <p class="wstep">Pracuję pod nazwą AlexGreen-Art, zdalnie, z całą Polską. Najlepiej rozumiem firmy prowadzone przez jedną, dwie albo trzy osoby — takie, gdzie właściciel sam odbiera telefon i sam liczy, czy coś się opłaca.</p>
-    </div>
-    <div class="dwie-kolumny">
-      <figure class="portret">
-        <img src="img/portret.jpg" width="900" height="1125" loading="lazy" decoding="async" alt="AlexGreen-Art">
-      </figure>
-      <div>
-        <p>Zanim cokolwiek zaprojektuję, pytam, po co ludzie dzwonią do firmy i czego szukają, kiedy trafią na stronę. Na tej podstawie powstaje jej układ: co ma być na samej górze, czego w ogóle nie musi być i dokąd ma prowadzić przycisk.</p>
-        <p>Nie zostawiam nikogo samego ze zdjęciami. Spośród tych, które są, wybieram te, które się nadadzą, kadruję je i przygotowuję do publikacji. Zajmuję się fotografią i pracą plastyczną, więc widzę, które zdjęcie zadziała, a które popsuje całe wrażenie.</p>
-          <p>Przez wiele lat zajmowałam się zawodowo jakością danych w dużych systemach firmowych. Stąd nawyk sprawdzania wszystkiego dwa razy: godzin otwarcia, cen, numerów telefonów i linków, zanim strona trafi do ludzi.</p>
-        <p>Za stronę płaci się raz. Nie ma abonamentu za system ani opłat za wtyczki — jedynym stałym kosztem jest domena, raz w roku, płacona bezpośrednio do rejestratora.</p>
-        <p>Domena jest rejestrowana na dane i konto firmy, do firmy należy też kod strony. Stronę można w każdej chwili przenieść gdzie indziej albo zlecić jej dalszy rozwój komuś innemu.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="blok blok-cien" id="kontakt">
   <div class="owijka">
     <div class="naglowek">
@@ -537,13 +542,13 @@
         <p class="nadpis">Kontakt</p>
         <h2 class="tytul">Proszę napisać kilka zdań o swojej firmie.</h2>
       </div>
-      <p class="wstep">Pierwsza wycena nic nie kosztuje. Wystarczy kilka zdań: czym zajmuje się firma i po co ludzie do niej dzwonią. Z tego wynika, jak strona ma wyglądać i ile będzie kosztowała. Jeśli wygodniej porozmawiać, oddzwonię o umówionej porze.</p>
+      <p class="wstep">Pierwsza wycena nic nie kosztuje. Wystarczy kilka zdań: czym zajmuje się firma i po co ludzie do niej dzwonią. Z tego wynika, jak strona ma wyglądać i ile będzie kosztowała. Jeśli wygodniej porozmawiać, proszę podać w mailu numer telefonu i dogodną porę — oddzwonię.</p>
     </div>
 
     <dl class="dane">
         <div>
           <dt>E-mail</dt>
-          <dd><a href="mailto:alexgreen.strony@gmail.com">alexgreen.strony@gmail.com</a></dd>
+          <dd><a href="mailto:alexgreen.strony@gmail.com">alexgreen.strony@gmail.com</a><span class="drobne">z numerem telefonu, jeśli mam oddzwonić</span></dd>
         </div>
         <div>
           <dt>Odpowiadam</dt>
@@ -551,7 +556,7 @@
         </div>
         <div>
           <dt>Obszar</dt>
-          <dd>Cała Polska, zdalnie<span class="drobne">ustalenia mailowo</span></dd>
+          <dd>Cała Polska, zdalnie</dd>
         </div>
         <div>
           <dt>Czas realizacji</dt>

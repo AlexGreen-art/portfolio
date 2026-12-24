@@ -1,4 +1,4 @@
-/* Portfolio — osiem stron, osiem problemów. Strona ma zejść pracom z drogi. */
+/* Portfolio — strona ma zejść pracom z drogi. */
 
 :root{
   --papier:#eff2ee;
@@ -29,8 +29,6 @@ h1,h2,h3{margin:0;font-family:var(--display);font-weight:400;letter-spacing:-.01
 [id]{scroll-margin-top:var(--naglowek)}
 
 .owijka{width:min(1180px,100% - 44px);margin-inline:auto}
-.waska{width:min(1180px,100% - 44px);margin-inline:auto}
-.waska > *{max-width:780px}
 
 /* ---------- pasek ---------- */
 .pasek{position:sticky;top:0;z-index:30;background:#fbfbf9;
@@ -84,8 +82,7 @@ h1,h2,h3{margin:0;font-family:var(--display);font-weight:400;letter-spacing:-.01
 .dwie-kolumny p{margin:14px 0 0;color:var(--atrament-jasny);font-size:.97rem}
 .dwie-kolumny>div>p:first-child{margin-top:0}
 .portret{margin:0}
-.portret img{width:100%;max-width:320px;height:auto;aspect-ratio:4/5;object-fit:cover;
-  object-position:center 22%;border-radius:3px;display:block}
+.portret img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 22%;border-radius:3px;display:block}
 .blok-ciemny .wstep{color:#a29eae}
 .blok-ciemny p{color:#b5b1bf}
 
@@ -94,18 +91,10 @@ h1,h2,h3{margin:0;font-family:var(--display);font-weight:400;letter-spacing:-.01
   letter-spacing:-.02em;color:var(--kosc)}
 .lead{color:var(--atrament-jasny);max-width:56ch;margin:24px 0 0;font-size:1.05rem}
 
-/* pas ośmiu zrzutów — pierwszy ekran ma pokazywać pracę, nie tylko o niej mówić */
 .hero-dol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
   gap:var(--rynna);align-items:start;margin-top:clamp(20px,2.4vw,32px);
   padding-top:clamp(20px,2.4vw,32px);border-top:1px solid #2b4a3c}
 .hero-dol .przyciski{margin-top:0}
-.okaz{margin:0}
-.okaz a{display:block;border:1px solid var(--linia);border-radius:2px;overflow:hidden;
-  background:var(--papier-cien)}
-.okaz a:hover{border-color:var(--fiolet)}
-.okaz img{width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;object-position:top}
-.okaz figcaption{margin-top:11px;font-size:.82rem;color:var(--atrament-jasny);
-  letter-spacing:.01em}
 
 /* zasady — blok w sekcji wyceny */
 .fakty{border-top:2px solid var(--atrament);padding-top:15px}
@@ -180,9 +169,6 @@ h1,h2,h3{margin:0;font-family:var(--display);font-weight:400;letter-spacing:-.01
   align-items:center;justify-content:center;text-align:center;padding:14px;
   font:600 .72rem/1.45 var(--tekst);letter-spacing:.08em;text-transform:uppercase;color:#807c86}
 .ph.brak img{display:none}
-.para{display:grid;grid-template-columns:minmax(0,.46fr) minmax(0,1fr);
-  gap:clamp(28px,4.5vw,64px);align-items:center}
-.ph-pion{aspect-ratio:4/5;border-radius:2px}
 
 /* ---------- dane ---------- */
 .dane{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--rynna);margin-top:clamp(30px,4vw,44px)}
@@ -194,7 +180,6 @@ h1,h2,h3{margin:0;font-family:var(--display);font-weight:400;letter-spacing:-.01
 .drobne{font-size:.85rem;color:var(--atrament-jasny)}
 
 .dane .drobne{display:block;margin-top:3px;line-height:1.45}
-.dopisek{margin-top:28px;color:var(--atrament-jasny);font-size:.95rem;max-width:66ch}
 
 /* ---------- stopka ---------- */
 .stopka{border-top:1px solid var(--linia);padding:24px 0;font-size:.86rem;
@@ -224,13 +209,11 @@ h1,h2,h3{margin:0;font-family:var(--display);font-weight:400;letter-spacing:-.01
   .menu-tel-numer{margin-top:14px;border-bottom:0!important;background:var(--atrament);
     color:var(--papier)!important;font-weight:600;text-align:center;border-radius:2px;
     padding:14px 0!important}
-  .praca,.para,.dwie-listy,.dwie-kolumny{grid-template-columns:1fr}
-  .portret img{max-width:280px}
+  .praca,.dwie-listy,.dwie-kolumny{grid-template-columns:1fr}
   .fakty-lista{grid-template-columns:1fr}
   .fakty-lista div{border-bottom:1px solid var(--linia)}
   .fakty-lista div:last-child{border-bottom:0}
   .praca:nth-child(even) .praca-foto{order:0}
-  .para .ph-pion{max-width:320px}
   .hero-dol{grid-template-columns:1fr;gap:22px}
   .hero-dol .przyciski{margin-top:0}
   .kroki{grid-template-columns:1fr}
@@ -286,3 +269,26 @@ h1,h2,h3{margin:0;font-family:var(--display);font-weight:400;letter-spacing:-.01
 #modernizacja .praca-rozw{margin-top:10px}
 
 .naglowek-gry{margin-top:clamp(56px,8vw,110px)}
+
+/* ---------- pozostałe projekty ---------- */
+.reszta{margin-top:clamp(36px,4.5vw,60px)}
+.reszta summary{display:table;margin-inline:auto;cursor:pointer;list-style:none}
+.reszta summary::-webkit-details-marker{display:none}
+.reszta-zwin,.reszta[open] .reszta-pokaz{display:none}
+.reszta[open] .reszta-zwin{display:inline}
+@media(min-width:901px){
+  .prace-reszta .praca:nth-child(odd) .praca-foto{order:2}
+  .prace-reszta .praca:nth-child(even) .praca-foto{order:0}
+}
+
+/* ---------- o mnie: zdjęcie równe z tekstem ---------- */
+.omnie-uklad{display:grid;grid-template-columns:200px minmax(0,1fr);gap:var(--rynna);margin-top:clamp(30px,4vw,48px)}
+.omnie-uklad p{margin:18px 0 0;font-size:1.06rem;line-height:1.7}
+.omnie-uklad p:first-child{margin-top:0;text-box:trim-start cap alphabetic}
+.omnie-uklad p:last-child{text-box:trim-end cap alphabetic}
+@media(min-width:901px){
+  .omnie-uklad .portret{position:relative}
+  .omnie-uklad .portret img{position:absolute;inset:0;height:100%;aspect-ratio:auto}
+}
+@media(max-width:900px){.omnie-uklad{align-items:start}}
+@media(max-width:640px){.omnie-uklad{grid-template-columns:1fr}.omnie-uklad .portret{width:180px}}
